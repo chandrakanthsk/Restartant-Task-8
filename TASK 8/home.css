@@ -1,0 +1,106 @@
+.table{
+    display:flex;
+    justify-content:left;
+    padding:40px;
+    background-color:rgb(215, 222, 224);
+    width: 100%;
+}
+
+table{
+    border-collapse:collapse;
+    width:500px;
+    background-color:#f0af6e;
+    width: 100%;
+    height: auto;
+    table-layout: fixed;
+}
+.qty{
+    width: 20%;
+    height: 30px;
+}
+
+th, td{
+    padding:12px;
+    text-align:center;
+}
+th{
+    background-color:#d78d68;
+    color:#222;
+}
+.burger{
+    width:100%;
+    height: 50%;
+    background-image:url("burger.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.fries{
+    width:100%;
+    height: 50%;
+    background-image:url("fries.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.chilly{
+    width:100%;
+    height: 50%;
+    background-image:url("chilli.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.pizza{
+    width:100%;
+    height: 50%;
+    background-image:url("pizza.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.salad{
+    width:100%;
+    height: 50%;
+    background-image:url("salad.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.orangejuice{
+    width:100%;
+    height: 50%;
+    background-image:url("orangejuice.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.milkshake{
+    width:100%;
+    height: 50%;
+    background-image:url("milkshake.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.ramen{
+    width:100%;
+    height: 50%;
+    background-image:url("ramen.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.icecream{
+    width:100%;
+    height: 50%;
+    background-image:url("icecream.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.shushi{
+    width:100%;
+    height: 50%;
+    background-image:url("shushi.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.mixedice{
+    width:100%;
+    height: 50%;
+    background-image:url("mixedice.jpg");
+    background-size:cover;
+    background-position:center;
+}

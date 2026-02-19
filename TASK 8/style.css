@@ -1,0 +1,124 @@
+/* reset */
+body{
+    margin:0;
+    font-family:Georgia, serif;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#c6bfbf;
+    padding:15px 40px;
+    display:flex;
+    align-items:center;
+}
+
+/* logo */
+.logo{
+    margin:0;
+    color:rgb(39,37,37);
+}
+.con2{
+ list-style:none;
+    display:flex;
+    gap:15px;
+    margin-left:auto;
+    padding:10px 20px;
+    
+    border-radius:12px;
+} 
+
+/* each button */
+.con2 li a{
+    text-decoration:none;
+    color:#222;
+    font-size:20px;
+    padding:10px 22px;
+    background:#f4c28b;
+    border-radius:25px;
+    transition:0.1s;
+    display:inline-block;
+}
+.con2 li a:hover{
+    background:#5d5df314;
+    color:rgb(37, 33, 33);
+    transform:translateY(-3px);
+}
+/* .table
+{
+    display:flex;
+    gap:20px;
+    padding:40px;
+    justify-content:center;
+    background-color: lightblue;
+    color: black;
+} */
+ .table{
+    display:flex;
+    justify-content:left;
+    padding:40px;
+    background-color:rgb(215, 222, 224);
+    width: 100%;
+}
+
+table{
+    border-collapse:collapse;
+    width:500px;
+    background-color:#f0af6e;
+    width: 100%;
+    height: auto;
+    table-layout: fixed;
+}
+.qty{
+    width: 20%;
+    height: 30px;
+}
+
+th, td{
+    padding:12px;
+    text-align:center;
+}
+th{
+    background-color:#d78d68;
+    color:#222;
+}
+.burger{
+    width:100%;
+    height: 50%;
+    background-image:url("burger.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.fries{
+    width:100%;
+    height: 50%;
+    background-image:url("fries.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.chilly{
+    width:100%;
+    height: 50%;
+    background-image:url("chilli.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.pizza{
+    width:100%;
+    height: 50%;
+    background-image:url("pizza.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.salad{
+    width:100%;
+    height: 50%;
+    background-image:url("salad.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.footer{
+    background-color:#c6bfbf;
+    padding:20px;
+    text-align:center;
+    color:rgb(39,37,37);
+}
