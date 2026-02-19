@@ -1,18 +1,14 @@
-/* reset */
+
 body{
     margin:0;
     font-family:Georgia, serif;
 }
-
-/* NAVBAR */
 .navbar{
     background:#c6bfbf;
     padding:15px 40px;
     display:flex;
     align-items:center;
 }
-
-/* logo */
 .logo{
     margin:0;
     color:rgb(39,37,37);
@@ -26,8 +22,6 @@ body{
     
     border-radius:12px;
 } 
-
-/* each button */
 .con2 li a{
     text-decoration:none;
     color:#222;
@@ -43,15 +37,6 @@ body{
     color:rgb(37, 33, 33);
     transform:translateY(-3px);
 }
-/* .table
-{
-    display:flex;
-    gap:20px;
-    padding:40px;
-    justify-content:center;
-    background-color: lightblue;
-    color: black;
-} */
  .table{
     display:flex;
     justify-content:left;
